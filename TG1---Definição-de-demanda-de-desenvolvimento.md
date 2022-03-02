@@ -1,2 +1,2 @@
-![](https://github.com/ana-cecilia-ba/engenharia-software/blob/main/TG1%20-%20Defini%C3%A7%C3%A3o%20de%20demanda%20de%20desenvolvimento.png)## 
+![](https://github.com/ana-cecilia-ba/engenharia-software/blob/main/TG1%20-%20Defini%C3%A7%C3%A3o%20de%20demanda%20de%20desenvolvimento.png)
 Link do Canvas com a definição da demanda de desenvolvimento: https://www.canva.com/design/DAE5B5UCpP8/NA-883A-8qGCRLhBP2N2tg/view?utm_content=DAE5B5UCpP8&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
