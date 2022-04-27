@@ -1,2 +1,3 @@
-## Diagrama de Classe4
-![image](https://user-images.githubusercontent.com/64544030/165579743-1f4cbdf9-6161-4487-881b-b3850e002ac0.png)
+## Diagrama de Classe
+![image](https://user-images.githubusercontent.com/64544030/165579860-e2db6166-6a87-4ac5-a94f-2447858726ad.png)
+
