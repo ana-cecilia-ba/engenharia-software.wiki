@@ -6,7 +6,8 @@
 
 ## Caso de Uso: Cliente solicita drone para realizar entrega
 ![](https://github.com/ana-cecilia-ba/engenharia-software/blob/main/SolicitarDrone.jpeg)
-[](https://lucid.app/lucidchart/38ac2c5d-313b-4b31-b8e6-0523a0d67e10/edit?invitationId=inv_0b26c37b-015e-40f7-9c73-c89fb172a180&page=0_0#)
+
+[LINK: Caso de uso ](https://lucid.app/lucidchart/38ac2c5d-313b-4b31-b8e6-0523a0d67e10/edit?invitationId=inv_0b26c37b-015e-40f7-9c73-c89fb172a180&page=0_0#)
 
 
 
